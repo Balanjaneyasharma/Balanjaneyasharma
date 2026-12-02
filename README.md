@@ -2,7 +2,7 @@
  
 **Making complex workflows feel simple.**
  
-Software engineer from Hyderabad, India, with about 3 years of experience building web products at Keka HR. I build backend services in C#/.NET and Java/Spring Boot, and frontends in Angular, where my career started.
+Software engineer from Hyderabad, India, with about 4 years of experience building web products at Keka HR. I build backend services in C#/.NET and Java/Spring Boot, and frontends in Angular, where my career started.
  
 I'm currently exploring how AI fits into everyday software development, and I build small tools and side projects outside work to learn new technologies.
  
