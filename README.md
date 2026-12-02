@@ -41,9 +41,8 @@ I'm currently exploring how AI fits into everyday software development, and I bu
 - Learning how AI can speed up real development work
 ## 📫 Connect
  
-<!-- Add your links, for example:
-- 💼 LinkedIn: https://www.linkedin.com/in/<your-handle>
-- 🌐 Portfolio: https://<your-site>
-- ✉️ Email: you@example.com
--->
+- 💼 LinkedIn: https://linkedin.com/in/balusharma
+- 🌐 Portfolio: https://portfolio-jade-theta-1kqcxyqbyr.vercel.app/
+- ✉️ Email: balanjaneyasarma@gmail.com
+
  
