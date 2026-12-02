@@ -37,10 +37,10 @@ I'm currently exploring how AI fits into everyday software development, and I bu
 | [**mock-api-server**](https://github.com/Balanjaneyasharma/mock-api-server) | A mock API server for frontend development. |
  
 ## 🌱 Currently
- 
-- Taking my backend skills in C#/.NET and Java further
-- Building the dashboard frontend for my Spring Boot URL shortener
-- Learning how AI can speed up real development work
+
+- 🔧 **Building:** ForgeFlow, a distributed workflow orchestration platform
+- 🖥️ **Developing:** An Angular dashboard for my [Spring Boot URL Shortener](https://github.com/Balanjaneyasharma/url-shortener-spring) to create, manage, and track shortened URLs
+- 🤖 **Exploring:** AI and its applications in software development
 ## 📫 Connect
  
 - 💼 LinkedIn: https://linkedin.com/in/balusharma
